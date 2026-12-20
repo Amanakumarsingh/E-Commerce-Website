@@ -2,6 +2,27 @@
 
 This is a complete full-stack e-commerce web application built using Java Web Technologies. 
 
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Products & Search
+![Products Page](screenshots/products.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin.png)
+
+---
+
+## Demo Admin Credentials
+- **Username**: `admin`
+- **Password**: `admin123`
+*(Note: For demo purposes only; use environment variables and hashed passwords in production.)*
+
 ## Project Overview
 
 The project follows the MVC (Model-View-Controller) architecture using:
@@ -115,10 +136,5 @@ If your MySQL root password is not `password`, you need to update it:
 - **Servlets returning 500 errors or not found**
   - **Fix**: Make sure you have the `@WebServlet("/path")` annotations correct, or that Tomcat is compiling classes to `WEB-INF/classes`.
 
----
-
-## Admin Credentials
-- **Username**: admin
-- **Password**: admin123
 
 

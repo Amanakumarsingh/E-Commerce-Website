@@ -101,88 +101,11 @@
                             </div>
                         </div>
                     </a>
-                </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                
+                </div>                
                 <div class="col-md-4">
                     <a href="product?action=category&category=Home" class="text-decoration-none">
                         <div class="card bg-dark text-white border-0 overflow-hidden rounded-3 shadow-sm product-card">
-                            <img src="https://images.unsplash.com/photo-1556020685-e631933fdd5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img opacity-50" alt="Home" style="height: 200px; object-fit: cover;">
-                            <div class="card-img-overlay d-flex align-items-center justify-content-center">
+                                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" class="card-img opacity-50" alt="Home" style="height: 200px; object-fit: cover;">                            <div class="card-img-overlay d-flex align-items-center justify-content-center">
                                 <h3 class="card-title fw-bold">Home</h3>
                             </div>
                         </div>
